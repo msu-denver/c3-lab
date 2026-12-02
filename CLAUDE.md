@@ -51,7 +51,7 @@ c3-lab/
 
 ### Prerequisites
 
-- Ruby 2.7+ with Bundler
+- Ruby 3.2 (the version CI builds the site with) and Bundler
 - Git
 
 ### Running Locally
