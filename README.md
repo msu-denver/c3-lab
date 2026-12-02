@@ -46,7 +46,7 @@ The site will be available at `http://localhost:4000/`
 
 ### Prerequisites
 
-- Ruby 2.7+
+- Ruby 3.2 (the version CI builds the site with)
 - Bundler (`gem install bundler`)
 
 ### Project Structure
